@@ -1,0 +1,6 @@
+| DoctorID | DoctorName       | Specialty         | Department  |
+| -------- | ---------------- | ----------------- | ----------- |
+| D001     | Dr. Meera Patel  | Cardiologist      | Cardiology  |
+| D002     | Dr. Raghav Menon | Neurologist       | Neurology   |
+| D003     | Dr. Sneha Kapoor | Orthopedic        | Orthopedics |
+| D004     | Dr. Anil Verma   | General Physician | General     |

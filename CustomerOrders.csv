@@ -1,0 +1,12 @@
+| OrderID | CustomerID | CustomerName | OrderDate  | OrderValue | Quantity | ProductCategory |
+| ------- | ---------- | ------------ | ---------- | ---------- | -------- | --------------- |
+| O001    | C001       | Arjun        | 2023-01-10 | 5000       | 2        | Electronics     |
+| O002    | C002       | Priya        | 2023-01-12 | 3000       | 1        | Clothing        |
+| O003    | C003       | Kiran        | 2023-01-15 | 7000       | 3        | Electronics     |
+| O004    | C001       | Arjun        | 2023-02-05 | 2500       | 1        | Books           |
+| O005    | C004       | Sneha        | 2023-02-08 | 4500       | 2        | Clothing        |
+| O006    | C002       | Priya        | 2023-02-10 | 6000       | 4        | Home & Kitchen  |
+| O007    | C005       | Manoj        | 2023-02-12 | 8000       | 5        | Electronics     |
+| O008    | C003       | Kiran        | 2023-02-15 | 2000       | 1        | Books           |
+| O009    | C004       | Sneha        | 2023-03-01 | 3500       | 2        | Clothing        |
+| O010    | C002       | Priya        | 2023-03-05 | 9000       | 6        | Electronics     |

@@ -1,0 +1,7 @@
+| CustomerID | CustomerName  | Gender | Age | City      | Segment   |
+| ---------- | ------------- | ------ | --- | --------- | --------- |
+| C001       | Ananya Sharma | F      | 28  | Bangalore | Retail    |
+| C002       | Rajesh Kumar  | M      | 35  | Delhi     | Corporate |
+| C003       | Sneha Patel   | F      | 42  | Mumbai    | Retail    |
+| C004       | Amit Verma    | M      | 30  | Chennai   | SME       |
+| C005       | Kavya Nair    | F      | 25  | Hyderabad | Retail    |

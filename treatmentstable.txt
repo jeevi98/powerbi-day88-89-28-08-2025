@@ -1,0 +1,7 @@
+| TreatmentID | TreatmentName   | Cost  |
+| ----------- | --------------- | ----- |
+| T001        | General Checkup | 500   |
+| T002        | MRI Scan        | 3000  |
+| T003        | Heart Surgery   | 25000 |
+| T004        | Physiotherapy   | 1500  |
+| T005        | Blood Test      | 800   |

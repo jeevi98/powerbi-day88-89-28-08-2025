@@ -1,0 +1,10 @@
+| BillingID | AppointmentID | PaymentMode | Status  |
+| --------- | ------------- | ----------- | ------- |
+| B001      | A001          | Cash        | Paid    |
+| B002      | A002          | Credit Card | Paid    |
+| B003      | A003          | UPI         | Paid    |
+| B004      | A004          | Cash        | Pending |
+| B005      | A005          | Credit Card | Paid    |
+| B006      | A006          | UPI         | Paid    |
+| B007      | A007          | Cash        | Paid    |
+| B008      | A008          | UPI         | Pending |

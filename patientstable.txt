@@ -1,0 +1,7 @@
+| PatientID | PatientName  | Gender | Age | City      |
+| --------- | ------------ | ------ | --- | --------- |
+| P001      | Arjun Kumar  | M      | 32  | Bangalore |
+| P002      | Priya Sharma | F      | 45  | Delhi     |
+| P003      | Ramesh Singh | M      | 28  | Mumbai    |
+| P004      | Kavya Nair   | F      | 36  | Chennai   |
+| P005      | Mohan Das    | M      | 52  | Hyderabad |

@@ -1,0 +1,12 @@
+| EmployeeID | EmployeeName | Department | Salary | PerformanceScore | Age | JoiningDate |
+| ---------- | ------------ | ---------- | ------ | ---------------- | --- | ----------- |
+| E001       | Arjun        | HR         | 40000  | 78               | 29  | 2019-04-12  |
+| E002       | Priya        | Finance    | 60000  | 85               | 34  | 2020-06-25  |
+| E003       | Kiran        | IT         | 55000  | 92               | 28  | 2018-02-10  |
+| E004       | Meena        | Marketing  | 45000  | 65               | 31  | 2021-09-18  |
+| E005       | Suresh       | IT         | 70000  | 95               | 40  | 2017-11-30  |
+| E006       | Divya        | HR         | 38000  | 72               | 26  | 2022-01-15  |
+| E007       | Ramesh       | Finance    | 80000  | 88               | 38  | 2016-07-05  |
+| E008       | Sneha        | Marketing  | 50000  | 82               | 30  | 2019-10-22  |
+| E009       | Manoj        | IT         | 62000  | 90               | 32  | 2020-03-12  |
+| E010       | Kavya        | Finance    | 75000  | 68               | 37  | 2018-08-17  |

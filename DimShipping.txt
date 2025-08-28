@@ -1,0 +1,5 @@
+| ShippingID | ShippingMode   | AvgDeliveryDays | ShippingCostPerOrder |
+| ---------- | -------------- | --------------- | -------------------- |
+| S001       | Standard Class | 7               | 200                  |
+| S002       | First Class    | 3               | 500                  |
+| S003       | Same Day       | 1               | 1000                 |
